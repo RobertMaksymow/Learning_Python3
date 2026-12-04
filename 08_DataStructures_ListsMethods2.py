@@ -31,3 +31,12 @@ votes = ["Jake", "Jake", "Laurie", "Laurie", "Laurie", "Jake", "Jake", "Jake", "
 jake_votes = votes.count('Jake')
 print(jake_votes)
 
+# SORTING Lists
+names = ["Xander", "Buffy", "Angel", "Willow", "Giles"]
+names.sort()
+print(names)
+#['Angel', 'Buffy', 'Giles', 'Willow', 'Xander']
+
+names.sort(reverse=True)
+print(names)
+# ['Xander', 'Willow', 'Giles', 'Buffy', 'Angel']
