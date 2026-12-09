@@ -40,3 +40,17 @@ print(names)
 names.sort(reverse=True)
 print(names)
 # ['Xander', 'Willow', 'Giles', 'Buffy', 'Angel']
+
+
+# zipping Lists
+names = ["Jenny", "Alexus", "Sam", "Grace"]
+heights = [61, 70, 67, 64]
+
+names_and_heights = zip(names, heights)
+
+print(names_and_heights)
+#<zip object at 0x7f1631e86b48>
+
+converted_list = list(names_and_heights)
+print(converted_list)
+# [('Jenny', 61), ('Alexus', 70), ('Sam', 67), ('Grace', 64)]
