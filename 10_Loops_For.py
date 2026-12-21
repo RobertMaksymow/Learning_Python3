@@ -40,3 +40,39 @@ for item in items_on_sale:
     break
 
 print("End of search!")
+
+#Using continue in a for loop
+big_number_list = [1, 2, -1, 4, -5, 5, 2, -9]
+
+for i in big_number_list:
+  if i <= 0:
+    continue
+  print(i)
+
+# 1, 2, 4, 5, 2
+
+# Nested For Loops
+project_teams = [["Ava", "Samantha", "James"], ["Lucille", "Zed"], ["Edgar", "Gabriel"]]
+
+for team in project_teams:
+  print(team)
+
+# ["Ava", "Samantha", "James"] ["Lucille", "Zed"]["Edgar", "Gabriel"]
+
+# Loop through each sublist
+for team in project_teams:
+  # Loop elements in each sublist
+  for student in team:
+    print(student)
+# Ava Samantha James Lucille Zed Edgar Gabriel
+
+# Total sales from 3 locations
+sales_data = [[12, 17, 22], [2, 10, 3], [5, 12, 13]]
+total_sold = 0
+
+for location in sales_data:
+  for i in location:
+    total_sold = total_sold + i
+  
+print(total_sold)
+# 96
